@@ -1,0 +1,257 @@
+{
+  "heading": "Surface Area Of Solids",
+  "topics": [
+    {
+      "heading": "Surface Area Of Solids",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the surface area of the given prism."],
+    "options": [
+      { "text": "79 cm²" },
+      { "text": "180 cm²" },
+      { "text": "288 cm²" },
+      { "text": "344 cm²" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the surface area of the given prism."],
+    "options": [
+      { "text": "5779 cm²" },
+      { "text": "5740 cm²" },
+      { "text": "5788 cm²" },
+      { "text": "5796 cm²" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is its total surface area of the given square pyramid?"],
+    "options": [
+      { "text": "78 cm²" },
+      { "text": "80 cm²" },
+      { "text": "88 cm²" },
+      { "text": "90 cm²" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is its total surface area of the given square pyramid?"],
+    "options": [
+      { "text": "217 cm²" },
+      { "text": "218 cm²" },
+      { "text": "188 cm²" },
+      { "text": "190 cm²" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["The surface area of the cuboid shaped box given below is:"],
+    "options": [
+      { "text": "200 cm²" },
+      { "text": "208 cm²" },
+      { "text": "210 cm²" },
+      { "text": "218 cm²" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["The surface area of the cuboid shaped box given below is:"],
+    "options": [
+      { "text": "500 cm²" },
+      { "text": "528 cm²" },
+      { "text": "570 cm²" },
+      { "text": "592 cm²" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A cuboid is wrapped in gift paper, covering all its faces. If only its length is doubled, how will the amount of wrapping paper required change?"
+    ],
+    "options": [
+      { "text": "It remains the same" },
+      { "text": "It doubles" },
+      { "text": "It increases, but not doubles" },
+      { "text": "It decreases" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "David is building a triangular prism-shaped tent with two triangular doors at the front and back. The tent’s three rectangular sides need to be covered with fabric. If the triangular doors are 40 cm² each and the three rectangular faces are 100 cm², 120 cm², and 100 cm², how much fabric is needed to cover the tent?"
+    ],
+    "options": [
+      { "text": "320 cm²" },
+      { "text": "260 cm²" },
+      { "text": "220 cm²" },
+      { "text": "200 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A rectangular-based prism has a base of 8 cm × 6 cm. The height is 10 cm. What is the total surface area?"
+    ],
+    "options": [
+      { "text": "376 cm²" },
+      { "text": "196 cm²" },
+      { "text": "216 cm²" },
+      { "text": "240 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["If a cube is cut into 8 smaller cubes of equal size, what happens to the total surface area?"],
+    "options": [
+      { "text": "It remains the same" },
+      { "text": "It triples" },
+      { "text": "It increases" },
+      { "text": "It decreases" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Sophia wants to paint a large wooden box shaped like a rectangular prism. The box is 80 cm long, 50 cm wide, and 60 cm tall. However, the bottom of the box will not be painted since it will always rest on the floor. How much surface area does Sophia need to paint?"
+    ],
+    "options": [
+      { "text": "19,600 cm²" },
+      { "text": "17,000 cm²" },
+      { "text": "15,800 cm²" },
+      { "text": "18,800 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["If the length of a cuboid is doubled while keeping breadth and height the same, which faces’ areas increase?"],
+    "options": [
+      { "text": "Only the top and bottom" },
+      { "text": "Only the front and back" },
+      { "text": "The faces that have length as one side" },
+      { "text": "All faces equally" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A cuboid has length 12 cm, width 4 cm, and height 6 cm. If the height is tripled while keeping the length and width the same, how does the total surface area change?"
+    ],
+    "options": [
+      { "text": "Decreases" },
+      { "text": "Triples" },
+      { "text": "Increases but not triples" },
+      { "text": "Remains the same" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Find the surface area of the given shape."],
+    "options": [
+      { "text": "280 cm²" },
+      { "text": "260 cm²" },
+      { "text": "290 cm²" },
+      { "text": "360 cm²" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A pentagonal prism has a regular pentagonal base. The height of the prism is 12 cm. If the area of one pentagonal base is 40 cm² and the perimeter of the base is 25 cm, what is the total surface area?"
+    ],
+    "options": [
+      { "text": "300 cm²" },
+      { "text": "380 cm²" },
+      { "text": "440 cm²" },
+      { "text": "500 cm²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Nine cubes of side 1 cm are joined to make the solid shown. Find the surface area of the solid."],
+    "options": [
+      { "text": "26 cm²" },
+      { "text": "29 cm²" },
+      { "text": "33 cm²" },
+      { "text": "38 cm²" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["Eight cubes of side 2 cm are joined to make the solid shown. Find the surface area of the solid."],
+    "options": [
+      { "text": "116 cm²" },
+      { "text": "1243 cm²" },
+      { "text": "152 cm²" },
+      { "text": "166 cm²" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["Eight cubes of side 1 cm are joined to make the solid shown. Find the surface area of the solid."],
+    "options": [
+      { "text": "32 cm²" },
+      { "text": "30 cm²" },
+      { "text": "29 cm²" },
+      { "text": "26 cm²" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 19,
+    "question": ["8 cubes of side 3 cm are joined to make the solid shown. Find the surface area of the solid."],
+    "options": [
+      { "text": "378 cm²" },
+      { "text": "424 cm²" },
+      { "text": "544 cm²" },
+      { "text": "560 cm²" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["Twelve cubes of side 1 cm are joined to make the solid shown. Find the surface area of the solid."],
+    "options": [
+      { "text": "20 cm²" },
+      { "text": "24 cm²" },
+      { "text": "44 cm²" },
+      { "text": "64 cm²" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/12.png"
+  }
+]
+
+
+
+    }
+  ]
+}
